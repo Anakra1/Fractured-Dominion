@@ -1,0 +1,2 @@
+# Fractured Dominion website
+Extract all files directly into your local repository (not a subfolder). Open index.html to preview. Commit and push in GitHub Desktop; enable Pages from main / (root). The interactive model viewer uses an external library and requires internet access; test on GitHub Pages. Original concept art is included as compressed WebP and the two existing GLB development snapshots are included. No editable Blender files or private game code included.
