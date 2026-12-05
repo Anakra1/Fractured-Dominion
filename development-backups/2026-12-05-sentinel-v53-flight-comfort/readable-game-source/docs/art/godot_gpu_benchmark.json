@@ -1,0 +1,89 @@
+{
+  "renderer": "gl_compatibility",
+  "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+  "vsync": "disabled",
+  "warmup_frames": 40,
+  "sample_frames": 120,
+  "results": [
+    {
+      "id": "TCD_Sentinel",
+      "load_ms": 30.904,
+      "lod": 0,
+      "mean_frame_ms": 1.1007333333333322,
+      "p95_frame_ms": 1.3888888888888886,
+      "draw_calls": 103,
+      "rendered_primitives": 44068,
+      "video_memory_bytes": 85037575
+    },
+    {
+      "id": "TCD_Excavator",
+      "load_ms": 276.853,
+      "lod": 0,
+      "mean_frame_ms": 0.8486166666666664,
+      "p95_frame_ms": 1.118,
+      "draw_calls": 89,
+      "rendered_primitives": 33850,
+      "video_memory_bytes": 136719645
+    },
+    {
+      "id": "AF_Spectre",
+      "load_ms": 276.214,
+      "lod": 0,
+      "mean_frame_ms": 0.8159916666666666,
+      "p95_frame_ms": 1.0462222222222226,
+      "draw_calls": 73,
+      "rendered_primitives": 29072,
+      "video_memory_bytes": 193228733
+    },
+    {
+      "id": "AF_Horizon",
+      "load_ms": 278.156,
+      "lod": 0,
+      "mean_frame_ms": 0.8843249999999997,
+      "p95_frame_ms": 1.292,
+      "draw_calls": 80,
+      "rendered_primitives": 30258,
+      "video_memory_bytes": 244250693
+    },
+    {
+      "id": "VI_Reaper",
+      "load_ms": 242.478,
+      "lod": 0,
+      "mean_frame_ms": 0.8258,
+      "p95_frame_ms": 1.073,
+      "draw_calls": 75,
+      "rendered_primitives": 29750,
+      "video_memory_bytes": 300881893
+    },
+    {
+      "id": "VI_Obliterator",
+      "load_ms": 290.647,
+      "lod": 0,
+      "mean_frame_ms": 0.9854416666666663,
+      "p95_frame_ms": 1.3888888888888886,
+      "draw_calls": 123,
+      "rendered_primitives": 76030,
+      "video_memory_bytes": 362361353
+    },
+    {
+      "id": "OSC_Harvester",
+      "load_ms": 284.176,
+      "lod": 0,
+      "mean_frame_ms": 0.8831083333333335,
+      "p95_frame_ms": 1.204,
+      "draw_calls": 95,
+      "rendered_primitives": 31144,
+      "video_memory_bytes": 418793001
+    },
+    {
+      "id": "OSC_Wayfarer",
+      "load_ms": 282.487,
+      "lod": 0,
+      "mean_frame_ms": 1.0925685185185174,
+      "p95_frame_ms": 1.3888888888888886,
+      "draw_calls": 91,
+      "rendered_primitives": 30958,
+      "video_memory_bytes": 469777925
+    }
+  ]
+}

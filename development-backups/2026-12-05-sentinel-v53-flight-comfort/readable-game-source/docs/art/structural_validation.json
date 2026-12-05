@@ -1,0 +1,518 @@
+[
+  {
+    "id": "AF_Aegis",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 29832,
+      "LOD1": 14306,
+      "LOD2": 4732
+    },
+    "all_lods_triangles": 48954,
+    "glb_bytes": 17078104,
+    "sha256": "b2f3808911aeb4ab1612fff0ab3ad85a821cf9b72af0dc3c4fba7ef3dcbff45c"
+  },
+  {
+    "id": "AF_Ascendant",
+    "errors": [],
+    "warnings": [
+      "LOD0 72912 outside provisional 75000\u2013150000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 72912,
+      "LOD1": 34984,
+      "LOD2": 11621
+    },
+    "all_lods_triangles": 119589,
+    "glb_bytes": 26313164,
+    "sha256": "ccfa6cfd36b0bc3ea8be3e82f39ac541566f5ab06998daaa4479c0d3b2900d8f"
+  },
+  {
+    "id": "AF_Aurora",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 40828,
+      "LOD1": 19584,
+      "LOD2": 6488
+    },
+    "all_lods_triangles": 66960,
+    "glb_bytes": 19426340,
+    "sha256": "de484a0f463e228d5beed9f88fc0da8d619f918ec593be715910bb8d27b3961b"
+  },
+  {
+    "id": "AF_Equinox",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 51340,
+      "LOD1": 24634,
+      "LOD2": 8170
+    },
+    "all_lods_triangles": 84204,
+    "glb_bytes": 21706992,
+    "sha256": "9e1d72a0eeaaf376d3b4346bab4d826681e363a101449af89ea71401bbb0dad8"
+  },
+  {
+    "id": "AF_Horizon",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 28724,
+      "LOD1": 13774,
+      "LOD2": 4556
+    },
+    "all_lods_triangles": 47126,
+    "glb_bytes": 16847752,
+    "sha256": "89b632f64d0e1cf0854b0d3d7f0ae606734c582933493b8e4aad8eeeab2ebac4"
+  },
+  {
+    "id": "AF_Meridian",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 33040,
+      "LOD1": 15844,
+      "LOD2": 5243
+    },
+    "all_lods_triangles": 54283,
+    "glb_bytes": 17863388,
+    "sha256": "ba384c899049eced01b9ee07d416d8a85591d0e072e4509a3392e4aca3759503"
+  },
+  {
+    "id": "AF_Prospector",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 31272,
+      "LOD1": 14998,
+      "LOD2": 4960
+    },
+    "all_lods_triangles": 51350,
+    "glb_bytes": 17346432,
+    "sha256": "f4e69703c16fc7f508dd3eb13b7845c82b1154f95a8e022fa4109dad34aa5e47"
+  },
+  {
+    "id": "AF_Pulsar",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 28644,
+      "LOD1": 13740,
+      "LOD2": 4546
+    },
+    "all_lods_triangles": 46990,
+    "glb_bytes": 16811040,
+    "sha256": "f3af76a640bd7c70e20d72ad8f0dd6f66ac2572a31b254c1a1587552bce7b728"
+  },
+  {
+    "id": "AF_Spectre",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 27548,
+      "LOD1": 13212,
+      "LOD2": 4370
+    },
+    "all_lods_triangles": 45190,
+    "glb_bytes": 16613752,
+    "sha256": "cc865f2d133b7d8d265cc4dfec398f7b6ebf0b83e688f83d23fbc17c3e9e4a2b"
+  },
+  {
+    "id": "OSC_Behemoth",
+    "errors": [],
+    "warnings": [
+      "LOD0 69916 outside provisional 75000\u2013150000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 69916,
+      "LOD1": 33540,
+      "LOD2": 11127
+    },
+    "all_lods_triangles": 114679,
+    "glb_bytes": 25305084,
+    "sha256": "fb500779a22a8379061af6091cc7273f25036fa57f7129a255b7315c40577053"
+  },
+  {
+    "id": "OSC_Harvester",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 29372,
+      "LOD1": 14076,
+      "LOD2": 4638
+    },
+    "all_lods_triangles": 48242,
+    "glb_bytes": 16562956,
+    "sha256": "d78191508352a51af3a1bad6a4ef241e84d5deb872114f31e75bd259d5f94108"
+  },
+  {
+    "id": "OSC_Marauder",
+    "errors": [],
+    "warnings": [
+      "LOD0 36312 outside provisional 40000\u201365000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 36312,
+      "LOD1": 17410,
+      "LOD2": 5750
+    },
+    "all_lods_triangles": 59556,
+    "glb_bytes": 18144808,
+    "sha256": "6951968680ae157fd11ac471d6cf5d6c928e2e9913e64764672204c1e2f41691"
+  },
+  {
+    "id": "OSC_Mechanic",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 25972,
+      "LOD1": 12444,
+      "LOD2": 4098
+    },
+    "all_lods_triangles": 42610,
+    "glb_bytes": 15925400,
+    "sha256": "8ff5362a4daa436d415a7310c139a0875864f0568ab47e313e080962a6792815"
+  },
+  {
+    "id": "OSC_Nomad",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 23688,
+      "LOD1": 11350,
+      "LOD2": 3736
+    },
+    "all_lods_triangles": 38846,
+    "glb_bytes": 15463060,
+    "sha256": "0fe849b16752dbfe946ca1bd98565bb4877e5ed6dc3aa30dea2966db17e7674d"
+  },
+  {
+    "id": "OSC_Outrider",
+    "errors": [],
+    "warnings": [
+      "LOD0 24848 outside provisional 25000\u201345000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 24848,
+      "LOD1": 11906,
+      "LOD2": 3922
+    },
+    "all_lods_triangles": 40748,
+    "glb_bytes": 15673272,
+    "sha256": "3e5686fbe189c3b65e684e55cd6bca9bf74fa432762bc2a64ece5802da74c7a5"
+  },
+  {
+    "id": "OSC_Pioneer",
+    "errors": [],
+    "warnings": [
+      "LOD0 47480 outside provisional 50000\u201390000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 47480,
+      "LOD1": 22770,
+      "LOD2": 7536
+    },
+    "all_lods_triangles": 77858,
+    "glb_bytes": 20505920,
+    "sha256": "7b97e0ae5a9e1dc3e0a91189d69e08624193cb66adc6facbaf8a63c6ed1f8b42"
+  },
+  {
+    "id": "OSC_Trailblazer",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 24928,
+      "LOD1": 11942,
+      "LOD2": 3932
+    },
+    "all_lods_triangles": 40886,
+    "glb_bytes": 15713624,
+    "sha256": "ee2f8376f153427c61af587c7b589ff13e49afd8888cf22c038430188e49398c"
+  },
+  {
+    "id": "OSC_Wayfarer",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 29180,
+      "LOD1": 13980,
+      "LOD2": 4609
+    },
+    "all_lods_triangles": 47937,
+    "glb_bytes": 16711208,
+    "sha256": "f79cbbe42255f810eba6f27aecb0e46e083f34e96eda5d9ecfc056671fef6e34"
+  },
+  {
+    "id": "TCD_Atlas",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 34104,
+      "LOD1": 16348,
+      "LOD2": 5407
+    },
+    "all_lods_triangles": 56015,
+    "glb_bytes": 17521088,
+    "sha256": "8de282670baa758861eb89c5cbb813b60e7be8f5d077780097aff9f6ec952303"
+  },
+  {
+    "id": "TCD_Dreadguard",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 76392,
+      "LOD1": 36640,
+      "LOD2": 12149
+    },
+    "all_lods_triangles": 125277,
+    "glb_bytes": 26335928,
+    "sha256": "8b2b151cd45d4c824153255160751a673d163eaeadcdd9aa7be5634faac60107"
+  },
+  {
+    "id": "TCD_Enforcer",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 30340,
+      "LOD1": 14546,
+      "LOD2": 4808
+    },
+    "all_lods_triangles": 49754,
+    "glb_bytes": 16586396,
+    "sha256": "3da3ef027773dc67d1fa21525d7d48960931110de715e41a2d22a7ac0f248090"
+  },
+  {
+    "id": "TCD_Excavator",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 32336,
+      "LOD1": 15504,
+      "LOD2": 5124
+    },
+    "all_lods_triangles": 53084,
+    "glb_bytes": 17001904,
+    "sha256": "b24d2cb98ae49e314e4ae608bdf4c6bc0b2f20ffa61c3f34b91d8d264e986282"
+  },
+  {
+    "id": "TCD_Ironclad",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 52804,
+      "LOD1": 25326,
+      "LOD2": 8393
+    },
+    "all_lods_triangles": 86583,
+    "glb_bytes": 21446264,
+    "sha256": "d71331d3a4747d4692b9cf970ec7b413a4ee1c2de038e2d0056b328bac32bb22"
+  },
+  {
+    "id": "TCD_Lifeline",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 31464,
+      "LOD1": 15084,
+      "LOD2": 4984
+    },
+    "all_lods_triangles": 51616,
+    "glb_bytes": 16843068,
+    "sha256": "3b021a2e37ef39b4100b30d6651d4b1121742288ef945a1fcb14729f0ea1559d"
+  },
+  {
+    "id": "TCD_Longbow",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 41516,
+      "LOD1": 19908,
+      "LOD2": 6590
+    },
+    "all_lods_triangles": 68074,
+    "glb_bytes": 18985676,
+    "sha256": "fcd7675f0312ad24fe4e10fb1c1aa7b693d39fe4912d491eb6385b702a2db48c"
+  },
+  {
+    "id": "TCD_Pathfinder",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 30444,
+      "LOD1": 14594,
+      "LOD2": 4822
+    },
+    "all_lods_triangles": 49932,
+    "glb_bytes": 16642896,
+    "sha256": "fe13a93c060f13bb7b3d3e9a6c355d559b2f22c6c9038d4b3f6e72459cd434e9"
+  },
+  {
+    "id": "TCD_Sentinel",
+    "errors": [],
+    "warnings": [
+      "LOD0 42932 outside provisional 15000\u201330000 budget"
+    ],
+    "passed": true,
+    "triangles": {
+      "LOD0": 42932,
+      "LOD1": 20580,
+      "LOD2": 6829
+    },
+    "all_lods_triangles": 70413,
+    "glb_bytes": 19259992,
+    "sha256": "ef338f37badd2c3e6d8db6ecc02571a68a3c46087152c210b7aa8c300484a4b9"
+  },
+  {
+    "id": "VI_Colossus",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 33668,
+      "LOD1": 16138,
+      "LOD2": 5340
+    },
+    "all_lods_triangles": 55302,
+    "glb_bytes": 16349244,
+    "sha256": "45698282367123c7ce9d7b3756aea92ff68f6d7a9e6b8e5e1d89fc8d0bfc1152"
+  },
+  {
+    "id": "VI_Custodian",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 30460,
+      "LOD1": 14602,
+      "LOD2": 4829
+    },
+    "all_lods_triangles": 49975,
+    "glb_bytes": 15564852,
+    "sha256": "d8dcccdd23e3ecc7c5414fa3ef23b76d3dbddffca32626a2a8fe137326a09e2c"
+  },
+  {
+    "id": "VI_Drudge",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 31900,
+      "LOD1": 15294,
+      "LOD2": 5057
+    },
+    "all_lods_triangles": 52371,
+    "glb_bytes": 15830640,
+    "sha256": "ddceeaf8dc1ddcb3d5ee3cf8857f852537883fa9c96be1b8caf96019b7149efa"
+  },
+  {
+    "id": "VI_Obliterator",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 75604,
+      "LOD1": 36266,
+      "LOD2": 12030
+    },
+    "all_lods_triangles": 123996,
+    "glb_bytes": 25054740,
+    "sha256": "0af843bb2f1af8ef4032f64b3fe9e95d07b1376f3decf157eebbd072c7050c91"
+  },
+  {
+    "id": "VI_Punisher",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 42432,
+      "LOD1": 20346,
+      "LOD2": 6725
+    },
+    "all_lods_triangles": 69587,
+    "glb_bytes": 17954860,
+    "sha256": "656a50fe488ecb7a5df961cc8b9a05922814cbda22b8556b5cf78e18f08e4e46"
+  },
+  {
+    "id": "VI_Ravager",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 29336,
+      "LOD1": 14064,
+      "LOD2": 4653
+    },
+    "all_lods_triangles": 48113,
+    "glb_bytes": 15306364,
+    "sha256": "896daebbbb5b66b8ee267d4e8468dbec25752c810f3650ec52c64a3e97f92580"
+  },
+  {
+    "id": "VI_Reaper",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 28176,
+      "LOD1": 13508,
+      "LOD2": 4467
+    },
+    "all_lods_triangles": 46211,
+    "glb_bytes": 15097244,
+    "sha256": "0ad8a909fb5dddab46f426bfdb35b8d64fa1f3e956f1033682cb5ada26b03dfe"
+  },
+  {
+    "id": "VI_Stalker",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 29416,
+      "LOD1": 14100,
+      "LOD2": 4663
+    },
+    "all_lods_triangles": 48251,
+    "glb_bytes": 15345940,
+    "sha256": "14c1064005681da8fda03d120d1c0ef7312fc156100de1a30c4e39628df93a26"
+  },
+  {
+    "id": "VI_Tyrant",
+    "errors": [],
+    "warnings": [],
+    "passed": true,
+    "triangles": {
+      "LOD0": 55736,
+      "LOD1": 26734,
+      "LOD2": 8843
+    },
+    "all_lods_triangles": 91397,
+    "glb_bytes": 20751680,
+    "sha256": "d800cb84f37d28e6bc809034440118b809d82a9b8e47c73e1ebb1f3e37010d83"
+  }
+]

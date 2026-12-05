@@ -1,0 +1,16 @@
+# Combat feedback — prototype 0.1.8
+
+Start **Flight-Test.cmd**, select Training Target, **T** to lock and **2** to fire. The moving opponent returns fire after being hit. Existing training ceasefire, fitting, energy and automatic saving rules are unchanged.
+
+- Firing produces a muzzle flash and a brief expanding impact at the actual hit position. A centre hit marker and damage number confirm successful damage, rather than merely activating a weapon.
+- Incoming hits identify the damaged layer and actual damage amount. A blue shield, amber armour or red hull indicator points toward the source relative to the camera. Rear sources also say **BEHIND**. Source-free defence-test hits show damage without inventing a direction.
+- Original synthesised sounds distinguish pulse laser, railgun, enemy fire, shield impact, metal impact, lock acquisition and warning. These are the first development sound palette, not a final authored soundscape. No external samples or franchise audio are used.
+- **SHIELDS LOW/DOWN**, **CAPACITOR LOW** and **HULL CRITICAL** appear above the ship HUD. Shield/hull warnings start at 25%, capacitor at 20%. They clear after recovery above 35%/30% respectively, preventing threshold chatter. Audio reminders are spaced eight seconds apart; dock/jump suppress combat warnings.
+
+Click **AUDIO**, next to Reset Target, to adjust combat volume, mute all combat audio, disable warning sounds or test a sound. Visual warnings remain active while muted. Settings save locally in `settings/combat-audio.json`; invalid files fall back to defaults. Combat tails stop on focus loss and menu/session changes; unfocused hits do not replay on return. The default combat level is 65% with warning sounds enabled.
+
+Gameplay owns damage/shot reports and source positions; the client consumes them for presentation. Reports contain actual applied damage per defence layer and do not restore from saves. Fast events between render frames can coalesce to the latest feedback; gameplay damage still processes normally. No accuracy, obstruction, explosion damage, camera shake, voice alerts, engine ambience, music or multiplayer authority is introduced in this pass.
+
+Verification: 80 tests pass, including layered reports, non-lethal clamping, invalid-source rejection and no stale events on reload. Godot integration checks shot/hit sound dispatch, directional indication, shield/capacitor warnings, hysteresis/cooldown, mute/focus behaviour, preference persistence/corrupt recovery and seven non-empty PCM clips, followed by the full gameplay loop. GPU captures were reviewed for the [combat view](../assets/previews/combat/combat-feedback-preview.png) and [audio panel](../assets/previews/combat/combat-audio-preview.png). Logs: `builds/design_review/combat-feedback-integration.log`, `combat-feedback-render.log`, `combat-audio-render.log`.
+
+Reproduce the two isolated GPU captures using the installed Godot console engine with `--path src/Client -- --preview-feedback` or `--preview-audio`. These use the separate preview database and temporary audio settings, and export reusable WAVs under `builds/audio/combat`. The generator is `src/Client/CombatAudio.cs`; exported reference clips and provenance are under `assets/audio/combat`.

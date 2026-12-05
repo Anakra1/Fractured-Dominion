@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "revision": "SC741_v53",
+  "unit_tests": {
+    "passed": 144,
+    "failed": 0
+  },
+  "structural": "PASS",
+  "godot_hangar_imports": 36,
+  "gpu_flight": "PASS",
+  "gpu_hangar": "reviewed",
+  "gpu_combat": "reviewed",
+  "client_smoke": "PASS",
+  "pirate_smoke": {
+    "result": "defeated",
+    "seconds": 21.7,
+    "player_shots": 13,
+    "player_hull": 220
+  },
+  "save_schema_changed": false,
+  "balance_changed": false,
+  "original_sources_preserved": true,
+  "active_test_process": 14408,
+  "fleet_performance_validated": false
+}

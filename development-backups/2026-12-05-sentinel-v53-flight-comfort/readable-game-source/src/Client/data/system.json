@@ -1,0 +1,438 @@
+{
+  "SchemaVersion": 3,
+  "Locations": [
+    {
+      "Id": "star",
+      "Name": "Vesper",
+      "Kind": "Star",
+      "X": -1400000,
+      "Y": 1000000,
+      "Z": -1800000,
+      "Radius": 6000
+    },
+    {
+      "Id": "planet",
+      "Name": "Nacre IV",
+      "Kind": "Planet",
+      "X": 560000,
+      "Y": 0,
+      "Z": -600000,
+      "Radius": 9000
+    },
+    {
+      "Id": "station",
+      "Name": "Aster Anchorage",
+      "Kind": "Station",
+      "X": 0,
+      "Y": 0,
+      "Z": 0,
+      "Radius": 250000
+    },
+    {
+      "Id": "belt",
+      "Name": "Cinder Reach",
+      "Kind": "Asteroid belt",
+      "X": -700000,
+      "Y": 0,
+      "Z": -360000,
+      "Radius": 1150
+    },
+    {
+      "Id": "drone",
+      "Name": "Training Target",
+      "Kind": "Practice drone",
+      "X": 58377.670902945785,
+      "Y": -36585,
+      "Z": 217868.43382724852,
+      "Radius": 6
+    },
+    {
+      "Id": "pirate",
+      "Name": "Marauder Pirate",
+      "Kind": "Hostile pirate",
+      "X": 79043.33637820162,
+      "Y": 450000,
+      "Z": 294993.7473531255,
+      "Radius": 7
+    }
+  ],
+  "Speed": 38,
+  "Targeting": {
+    "Range": 750,
+    "LockSeconds": 1.2
+  },
+  "TrainingOpponent": {
+    "PatrolRadius": 18,
+    "AngularSpeed": 0.35,
+    "WeaponRange": 220,
+    "Damage": 24,
+    "FireSeconds": 2
+  },
+  "Pirate": {
+    "Enabled": true,
+    "DetectionRange": 800,
+    "WeaponRange": 650,
+    "Damage": 16,
+    "FireSeconds": 1.8,
+    "Speed": 30,
+    "BurstSpeed": 46,
+    "Acceleration": 18,
+    "LeashRange": 2200,
+    "Shield": 80,
+    "Armour": 90,
+    "Hull": 150
+  },
+  "Flight": {
+    "Acceleration": 14,
+    "LateralAcceleration": 9,
+    "ReverseAcceleration": 8,
+    "BrakingAcceleration": 22,
+    "AngularAcceleration": 3,
+    "AngularSpeed": 1.15,
+    "CoastDrag": 0.18,
+    "ArrivalTolerance": 0.12
+  },
+  "CargoCapacity": 30,
+  "OrePrice": 24,
+  "Market": [
+    {
+      "Id": "ferrite",
+      "BuyPrice": 30,
+      "SellPrice": 24
+    },
+    {
+      "Id": "copper",
+      "BuyPrice": 24,
+      "SellPrice": 18
+    },
+    {
+      "Id": "tin",
+      "BuyPrice": 44,
+      "SellPrice": 36
+    },
+    {
+      "Id": "miner-i",
+      "BuyPrice": 180,
+      "SellPrice": 90
+    },
+    {
+      "Id": "miner-ii",
+      "BuyPrice": 420,
+      "SellPrice": 210
+    },
+    {
+      "Id": "pulse-laser",
+      "BuyPrice": 250,
+      "SellPrice": 125
+    },
+    {
+      "Id": "railgun",
+      "BuyPrice": 650,
+      "SellPrice": 325
+    },
+    {
+      "Id": "shield-booster",
+      "BuyPrice": 220,
+      "SellPrice": 110
+    },
+    {
+      "Id": "shield-extender",
+      "BuyPrice": 300,
+      "SellPrice": 150
+    },
+    {
+      "Id": "light-armour",
+      "BuyPrice": 160,
+      "SellPrice": 80
+    },
+    {
+      "Id": "heavy-armour",
+      "BuyPrice": 280,
+      "SellPrice": 140
+    },
+    {
+      "Id": "ion-drive",
+      "BuyPrice": 250,
+      "SellPrice": 125
+    },
+    {
+      "Id": "cruise-drive",
+      "BuyPrice": 450,
+      "SellPrice": 225
+    },
+    {
+      "Id": "cap-battery",
+      "BuyPrice": 200,
+      "SellPrice": 100
+    },
+    {
+      "Id": "flux-coil",
+      "BuyPrice": 260,
+      "SellPrice": 130
+    }
+  ],
+  "MiningRange": 65,
+  "JumpDrive": {
+    "ChargeSeconds": 2.4,
+    "TransitSeconds": 3.0,
+    "ArrivalSeconds": 0.8,
+    "CooldownSeconds": 4.0,
+    "MinDistance": 1500,
+    "MaxDistance": 4000000,
+    "LocalNavigationRange": 1500
+  },
+  "Equipment": {
+    "Hull": {
+      "Shield": 160,
+      "Armour": 180,
+      "Hull": 220,
+      "Capacitor": 240,
+      "CapacitorRecharge": 5,
+      "ShieldRecharge": 2,
+      "Power": 70,
+      "Cpu": 60,
+      "JumpEnergyCost": 40
+    },
+    "Slots": [
+      {
+        "Id": "high1",
+        "Name": "Hardpoint 1",
+        "Allowed": [
+          "Mining",
+          "Weapon"
+        ]
+      },
+      {
+        "Id": "high2",
+        "Name": "Hardpoint 2",
+        "Allowed": [
+          "Mining",
+          "Weapon"
+        ]
+      },
+      {
+        "Id": "shield",
+        "Name": "Shield module",
+        "Allowed": [
+          "Shield"
+        ]
+      },
+      {
+        "Id": "armour",
+        "Name": "Armour plating",
+        "Allowed": [
+          "Armour"
+        ]
+      },
+      {
+        "Id": "propulsion",
+        "Name": "Propulsion unit",
+        "Allowed": [
+          "Propulsion"
+        ]
+      },
+      {
+        "Id": "capacitor",
+        "Name": "Engineering unit",
+        "Allowed": [
+          "Capacitor"
+        ]
+      }
+    ],
+    "Modules": [
+      {
+        "Id": "miner-i",
+        "Name": "Cinder Miner I",
+        "Description": "Efficient starter mining laser. Extracts one ferrite per cycle.",
+        "Kind": "Mining",
+        "Power": 12,
+        "Cpu": 10,
+        "CycleSeconds": 0.8,
+        "EnergyCost": 6,
+        "Range": 65,
+        "MiningYield": 1
+      },
+      {
+        "Id": "miner-ii",
+        "Name": "Cinder Miner II",
+        "Description": "Higher extraction yield with greater power, computing and capacitor demand.",
+        "Kind": "Mining",
+        "Power": 24,
+        "Cpu": 18,
+        "CycleSeconds": 0.8,
+        "EnergyCost": 11,
+        "Range": 65,
+        "MiningYield": 2
+      },
+      {
+        "Id": "pulse-laser",
+        "Name": "Beacon Pulse Laser",
+        "Description": "Rapid energy weapon for close-range defence. Test it against the station training target.",
+        "Kind": "Weapon",
+        "Power": 18,
+        "Cpu": 14,
+        "CycleSeconds": 1.0,
+        "EnergyCost": 12,
+        "Range": 550,
+        "Damage": 26
+      },
+      {
+        "Id": "railgun",
+        "Name": "Threadline Railgun",
+        "Description": "Harder hits at longer range; high reactor and capacitor demand.",
+        "Kind": "Weapon",
+        "Power": 28,
+        "Cpu": 21,
+        "CycleSeconds": 1.6,
+        "EnergyCost": 22,
+        "Range": 700,
+        "Damage": 52
+      },
+      {
+        "Id": "shield-booster",
+        "Name": "Aegis Shield Booster",
+        "Description": "Adds 40 shield capacity. Activate to restore shield using capacitor.",
+        "Kind": "Shield",
+        "Power": 10,
+        "Cpu": 10,
+        "ShieldBonus": 40,
+        "CycleSeconds": 1.5,
+        "EnergyCost": 18,
+        "ShieldRepair": 34
+      },
+      {
+        "Id": "shield-extender",
+        "Name": "Bastion Shield Extender",
+        "Description": "Passive shield capacity. No active repair or capacitor consumption.",
+        "Kind": "Shield",
+        "Power": 15,
+        "Cpu": 8,
+        "ShieldBonus": 120
+      },
+      {
+        "Id": "light-armour",
+        "Name": "Woven Armour Mesh",
+        "Description": "Lightweight passive protection with no speed penalty.",
+        "Kind": "Armour",
+        "Power": 0,
+        "Cpu": 3,
+        "ArmourBonus": 40
+      },
+      {
+        "Id": "heavy-armour",
+        "Name": "Layered Armour Plate",
+        "Description": "Adds 120 armour capacity at the cost of ten percent sublight speed.",
+        "Kind": "Armour",
+        "Power": 0,
+        "Cpu": 5,
+        "ArmourBonus": 120,
+        "SpeedMultiplier": 0.9
+      },
+      {
+        "Id": "ion-drive",
+        "Name": "Vector Ion Thruster",
+        "Description": "Main propulsion. Activate for 1.8x speed at seven capacitor per second.",
+        "Kind": "Propulsion",
+        "Power": 10,
+        "Cpu": 8,
+        "CycleSeconds": 1.0,
+        "EnergyCost": 7,
+        "ActiveSpeedMultiplier": 1.8
+      },
+      {
+        "Id": "cruise-drive",
+        "Name": "Wayfarer Cruise Drive",
+        "Description": "Twenty-five percent higher base speed. Active thrust multiplies it by 1.6.",
+        "Kind": "Propulsion",
+        "Power": 16,
+        "Cpu": 10,
+        "CycleSeconds": 1.0,
+        "EnergyCost": 10,
+        "SpeedMultiplier": 1.25,
+        "ActiveSpeedMultiplier": 1.6
+      },
+      {
+        "Id": "cap-battery",
+        "Name": "Reservoir Cap Battery",
+        "Description": "Passive engineering module adding 100 capacitor capacity.",
+        "Kind": "Capacitor",
+        "Power": 4,
+        "Cpu": 5,
+        "CapacitorBonus": 100
+      },
+      {
+        "Id": "flux-coil",
+        "Name": "Flux Recharge Coil",
+        "Description": "Passive engineering module adding three capacitor recharge per second.",
+        "Kind": "Capacitor",
+        "Power": 7,
+        "Cpu": 7,
+        "CapacitorRechargeBonus": 3
+      }
+    ],
+    "StarterFit": {
+      "high1": "miner-i",
+      "high2": "pulse-laser",
+      "shield": "shield-booster",
+      "armour": "light-armour",
+      "propulsion": "ion-drive",
+      "capacitor": "cap-battery"
+    },
+    "StarterHangar": [
+      "miner-i",
+      "miner-ii",
+      "pulse-laser",
+      "railgun",
+      "shield-extender",
+      "heavy-armour",
+      "cruise-drive",
+      "flux-coil"
+    ]
+  },
+  "StationDocking": {
+    "LayoutVersion": 4,
+    "RestoreExclusionRadius": 350000,
+    "Ports": [
+      {
+        "Id": "bay_01",
+        "Approach": {
+          "X": 58337.81277,
+          "Y": -36600,
+          "Z": 217719.68125
+        },
+        "Threshold": {
+          "X": 58234.28515,
+          "Y": -36600,
+          "Z": 217333.31092
+        },
+        "Berth": {
+          "X": 58078.99372,
+          "Y": -36600,
+          "Z": 216753.75542
+        },
+        "ClearWidth": 75000,
+        "ClearHeight": 29700
+      },
+      {
+        "Id": "bay_02",
+        "Approach": {
+          "X": 204281.7752,
+          "Y": -36600,
+          "Z": 95258.1562
+        },
+        "Threshold": {
+          "X": 203919.25208,
+          "Y": -36600,
+          "Z": 95089.10889
+        },
+        "Berth": {
+          "X": 203375.46741,
+          "Y": -36600,
+          "Z": 94835.53793
+        },
+        "ClearWidth": 51000,
+        "ClearHeight": 29700
+      }
+    ]
+  }
+}

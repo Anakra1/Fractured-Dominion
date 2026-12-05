@@ -1,0 +1,199 @@
+{
+  "files": [
+    {
+      "name": "sentinel-v53-preview.jpg",
+      "bytes": 64932,
+      "sha256": "5e60ae0cf5d3a3ec3036a65a505eadfd873a0fae368b0db924a146a9f37e4896"
+    },
+    {
+      "name": "sentinel-v53.glb",
+      "bytes": 9292972,
+      "sha256": "1eed22cd63d88324e7ebcab0eace40e08d87807e07e4941360208769e2ee7069"
+    },
+    {
+      "name": "sentinel-v54-web.glb",
+      "bytes": 11841436,
+      "sha256": "cf1e3be2e1bbde470d0f20e4b310e26ef1f17766d8906da90323606db87367b8"
+    },
+    {
+      "name": "Sentinel_SC741_ArmourFit_v51.blend",
+      "bytes": 8547564,
+      "sha256": "c2ab6dcb9f187da216ad06dfdbb88f45613e1d1654031dda4673758a426cb072"
+    },
+    {
+      "name": "Sentinel_SC741_ArticulatedTurrets_v21.blend",
+      "bytes": 2814883,
+      "sha256": "e7e9f7de27e4d8580e5bd2c9e714164bf07e0e7ebc63ae73ac5b6dec05117f8c"
+    },
+    {
+      "name": "Sentinel_SC741_BowProfileStudy_v29.blend",
+      "bytes": 7876010,
+      "sha256": "a749c7d76597b310b414685f77a727a3f7e28cdc2878bbf9b91ffdcef7c12972"
+    },
+    {
+      "name": "Sentinel_SC741_CommandBridge_v22.blend",
+      "bytes": 2861007,
+      "sha256": "f5550899f902149781f6d28898a2b9fa79eb509af22c825df62b1f2e2f28ece2"
+    },
+    {
+      "name": "Sentinel_SC741_ConceptDetail_v27.blend",
+      "bytes": 7492168,
+      "sha256": "836e2b4a62a87801e8b8132ec8e1aaa8ebbbb6379b9e252ebb7a3789fe136d33"
+    },
+    {
+      "name": "Sentinel_SC741_DorsalRefined_v25.blend",
+      "bytes": 3169406,
+      "sha256": "459ea7b19dc5e4b7247a6e776c8fa25b4f1c97b3f0c90da044a9c3bb952af7c7"
+    },
+    {
+      "name": "Sentinel_SC741_FlattenedMidRow_v42.blend",
+      "bytes": 8702789,
+      "sha256": "22c16906d821aaf5d4c35a0e2f00397255455f70827831b78c271de9d4709ed5"
+    },
+    {
+      "name": "Sentinel_SC741_FlushSidePanel_v43.blend",
+      "bytes": 8873151,
+      "sha256": "876bb24751115ea7a43b9bec7e52c82f1e552268f3631d270a504ab88cba5b23"
+    },
+    {
+      "name": "Sentinel_SC741_LevelAftShoulders_v49.blend",
+      "bytes": 8596405,
+      "sha256": "6a6ca561760c7c6545d20046be84c895feb25e54d2cc823645d0f806f629cc2c"
+    },
+    {
+      "name": "Sentinel_SC741_LevelDeckShoulders_v48.blend",
+      "bytes": 8303089,
+      "sha256": "5e1d9f3ff2803d5f0a5ef2c83e295e2c6c3f2263d23ffb1b210218f402a2bd58"
+    },
+    {
+      "name": "Sentinel_SC741_LevelShoulders_v47.blend",
+      "bytes": 9000343,
+      "sha256": "01d5ef1a999afde0559ca8652c320145f547b673819c4eaf67dab1c21f198350"
+    },
+    {
+      "name": "Sentinel_SC741_LowerArmour_v50.blend",
+      "bytes": 8492892,
+      "sha256": "c11dafa0a65ced8cb391a4645086be03d74835d2ce184ed34f4806cb954454f0"
+    },
+    {
+      "name": "Sentinel_SC741_MidRowArmour_v45.blend",
+      "bytes": 8686779,
+      "sha256": "fd74b23b57c0041fe802504e3788800ddf9799434c1199fed047d26f73f9d4a8"
+    },
+    {
+      "name": "Sentinel_SC741_ModularUpperArmour_Cleaned_v36.blend",
+      "bytes": 8543181,
+      "sha256": "2ac036a78e845661dd6654834ae969d98e26eb35fa57b35e81bfee243ac40b28"
+    },
+    {
+      "name": "Sentinel_SC741_ModularUpperArmour_v35.blend",
+      "bytes": 8006468,
+      "sha256": "b95528fd905d56d10a749c1ec8bfd8230593c124ecc3d6bd2f3d291e89b80a1f"
+    },
+    {
+      "name": "Sentinel_SC741_PlumbSidePanel_v44.blend",
+      "bytes": 8698875,
+      "sha256": "86efd4926c2f551a58f68a878b1c706a570039276b9965d9e0f249f8a6da9bd3"
+    },
+    {
+      "name": "Sentinel_SC741_PreEngineeringBay_v54.blend",
+      "bytes": 8948801,
+      "sha256": "fbcd7ecf4c17acd5991536b81baabe6a88f7abacbd9a3e5b69ebc239db8aae9c"
+    },
+    {
+      "name": "Sentinel_SC741_RailsRemoved_v46.blend",
+      "bytes": 8622622,
+      "sha256": "5c58f17da7b8f61efa8e17e3918c5bb7190b1d9580f95067de8d686b7388f622"
+    },
+    {
+      "name": "Sentinel_SC741_RecessedEngineeringBay_v54.blend",
+      "bytes": 8637447,
+      "sha256": "0f87741a4e93b86de320b3864c518bd86a39754b1b16aa3ef313ad45856fa612"
+    },
+    {
+      "name": "Sentinel_SC741_ServiceFinish_v26.blend",
+      "bytes": 7301208,
+      "sha256": "549a5141a35de651572fec409844816f557a2877f90d25c7641406aba3921c76"
+    },
+    {
+      "name": "Sentinel_SC741_ServiceFinish_v26.glb",
+      "bytes": 26273268,
+      "sha256": "f77db566ca87bcc9b5023e79e78eb346f97019edd570dfe91d1efc7775ad4b93"
+    },
+    {
+      "name": "Sentinel_SC741_SidePanelLibrary_v38.blend",
+      "bytes": 8539759,
+      "sha256": "34d73c6ad8d4795c17f1fd913ad350cd9b7abec5ed975ade1f25252c46ac79dc"
+    },
+    {
+      "name": "Sentinel_SC741_SidePanelTrial_v39.blend",
+      "bytes": 8538779,
+      "sha256": "a76f42497a6e68f43d57da0d05432f099ad1b2ee72d0f71b6bdb01ca16349d33"
+    },
+    {
+      "name": "Sentinel_SC741_SmoothMidRowPanel_v41.blend",
+      "bytes": 8724332,
+      "sha256": "a48802b6fb89c506ce18e4846599436d7c439be1d7a570e3aa7e094da2a537b9"
+    },
+    {
+      "name": "Sentinel_SC741_SquaredRectangles_v52.blend",
+      "bytes": 8640780,
+      "sha256": "db1b7021d1bbb44fdf6aa0a874affa7f5fdc1714fddafd182eef1d1bbbcdeb10"
+    },
+    {
+      "name": "Sentinel_SC741_SquaredSmallRectangle_v53.blend",
+      "bytes": 8799040,
+      "sha256": "437905d4d512ae25e0c62d7df934e6207c712ef46705bdd37220b247970e284e"
+    },
+    {
+      "name": "Sentinel_SC741_SternRefined_v23.blend",
+      "bytes": 2992366,
+      "sha256": "dc57d00ea0dcecdb80b26441508d369eb365509f0eb7012493e099ae8545471b"
+    },
+    {
+      "name": "Sentinel_SC741_StrippedMidRow_v40.blend",
+      "bytes": 8719933,
+      "sha256": "c3893b3d8fd3f36f9110d5b46220edcb5482419aa1eb054b86dc494b4734778d"
+    },
+    {
+      "name": "Sentinel_SC741_TripleDrive_RecessedPanels_v28.blend",
+      "bytes": 7868888,
+      "sha256": "d479c79835401e61fb570764c8caf8e95583a5e3caa581a0aa2122944fc55069"
+    },
+    {
+      "name": "Sentinel_SC741_TwinDriveModular_v37.blend",
+      "bytes": 8557443,
+      "sha256": "0d59b3a64a49e9b69a8dfd62bdc6c648ed4310e0299c1c6e87df0326a53e7710"
+    },
+    {
+      "name": "Sentinel_SC741_UpperArmourLibrary_v30.blend",
+      "bytes": 7884507,
+      "sha256": "9040141c61ae52aea05813af3ad636b407923d6282e5ed9987d3f58512579d6a"
+    },
+    {
+      "name": "Sentinel_SC741_UpperArmourLibrary_v34.blend",
+      "bytes": 7903301,
+      "sha256": "c9c29796c5afbb4755643a1e63671f7be774e4c6d4ab2ffd890bb9f0b67ff245"
+    },
+    {
+      "name": "Sentinel_SC741_UpperArmourOuterRecess_v33.blend",
+      "bytes": 7886623,
+      "sha256": "251dd7df68da61541808c4172a86758dc762eda56005593db938c3ae62046bb2"
+    },
+    {
+      "name": "Sentinel_SC741_UpperArmourRecess_v31.blend",
+      "bytes": 7883816,
+      "sha256": "a87a93e658f73d51204c575bc321af8281ef7b44bbbf478a252eec6ebe83f960"
+    },
+    {
+      "name": "Sentinel_SC741_UpperArmourRecessPair_v32.blend",
+      "bytes": 7884020,
+      "sha256": "91ce69dc9b9ed9b3783c4c2ffe2038ba4fe61e7de514ca2e64f46bf7df10f9d8"
+    },
+    {
+      "name": "Sentinel_SC741_VentralRefined_v24.blend",
+      "bytes": 3129321,
+      "sha256": "60470f31971870f251b0c270f89486c3a374fc36dc4626732f4fe7209f37de5f"
+    }
+  ]
+}

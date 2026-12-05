@@ -1,0 +1,26 @@
+[
+  {
+    "faction": "TCD",
+    "xcf": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\TCD_surface_library.xcf",
+    "layers": 7,
+    "png": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\TCD_gimp_paint_export.png"
+  },
+  {
+    "faction": "AF",
+    "xcf": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\AF_surface_library.xcf",
+    "layers": 7,
+    "png": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\AF_gimp_paint_export.png"
+  },
+  {
+    "faction": "VI",
+    "xcf": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\VI_surface_library.xcf",
+    "layers": 7,
+    "png": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\VI_gimp_paint_export.png"
+  },
+  {
+    "faction": "OSC",
+    "xcf": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\OSC_surface_library.xcf",
+    "layers": 7,
+    "png": "G:\\Codex\\2026-11-27\\files-pasted-by-the-user-fractured\\outputs\\FracturedDominion\\assets\\materials\\OSC_gimp_paint_export.png"
+  }
+]

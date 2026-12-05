@@ -1,0 +1,128 @@
+[
+  {
+    "id": "AF_Armour",
+    "passed": true,
+    "errors": [],
+    "sha256": "9914d950ee0a967fb84bd75ddb291143035d52e485e391f95b9a65d5dbf57806"
+  },
+  {
+    "id": "AF_Bridge",
+    "passed": true,
+    "errors": [],
+    "sha256": "537aa08ceb522e7e25324a1e8bd95fb3eae52fe41d8dfa2394d9f0edd03d39e1"
+  },
+  {
+    "id": "AF_Engine",
+    "passed": true,
+    "errors": [],
+    "sha256": "e699ae9820ec5d5de8b0d6229f2d4709fb0bd6872671f2737d57b94eba3cae9c"
+  },
+  {
+    "id": "AF_Hull",
+    "passed": true,
+    "errors": [],
+    "sha256": "04e0b621ea2027a3e2e4d999b680d22504c9919fd931d720a54cdf2d026d10a7"
+  },
+  {
+    "id": "AF_TurretYaw",
+    "passed": true,
+    "errors": [],
+    "sha256": "7c94dd3213a3b56ade84e1c4b86686042db51d9e709c98d5a82d79ffc158b30c"
+  },
+  {
+    "id": "VI_Armour",
+    "passed": true,
+    "errors": [],
+    "sha256": "df29afe2c5ab75949b97044bbef5ebd5e5378411d977f7b9001a9fa736acf689"
+  },
+  {
+    "id": "VI_Bridge",
+    "passed": true,
+    "errors": [],
+    "sha256": "d289bc0eaa8155a37e51c8d2c51947d3fc62900eb2e8ca76179a4e9e549bf3f0"
+  },
+  {
+    "id": "VI_Engine",
+    "passed": true,
+    "errors": [],
+    "sha256": "c155b16125ec7da9ed48a362d96468bbc861ee9284b30f630da1b4c41ce04672"
+  },
+  {
+    "id": "VI_Hull",
+    "passed": true,
+    "errors": [],
+    "sha256": "6c39350618d61817a93cd28b19f0fc2beecb453b71f16d1598efd94db5a7a0dd"
+  },
+  {
+    "id": "VI_TurretYaw",
+    "passed": true,
+    "errors": [],
+    "sha256": "81f1eafc02b5840ea1b0c3e458adaa0afdfc0affb59a1adfa29e04dcefd8a04b"
+  },
+  {
+    "id": "OSC_Armour",
+    "passed": true,
+    "errors": [],
+    "sha256": "6a0952fc91522e1af6bbdf59b8e59f0bb2d5b16d1c282720d4a59958ee999161"
+  },
+  {
+    "id": "OSC_Bridge",
+    "passed": true,
+    "errors": [],
+    "sha256": "7a7d36d05ba0271b92aeb12e83cf5b5e9963045ac58892a21d2649ae2b57c7a4"
+  },
+  {
+    "id": "OSC_Engine",
+    "passed": true,
+    "errors": [],
+    "sha256": "e533f296d5d0a9791f6d0007bf496615f0065092ddb118aac751549198758950"
+  },
+  {
+    "id": "OSC_Hull",
+    "passed": true,
+    "errors": [],
+    "sha256": "d4f14c24f4a4aac10a4b2a01aea87be96c9c59edffabb85d9cae7abf6184c61a"
+  },
+  {
+    "id": "OSC_MiningArmPivot",
+    "passed": true,
+    "errors": [],
+    "sha256": "4d8046544524bcb6e3a9af04c4ba431890050c767648a5568b2df16b942ee384"
+  },
+  {
+    "id": "OSC_TurretYaw",
+    "passed": true,
+    "errors": [],
+    "sha256": "73b9e749166d54c99175f4422a6cce80a99e7acc375671dc819c65b2655b76f5"
+  },
+  {
+    "id": "TCD_Armour",
+    "passed": true,
+    "errors": [],
+    "sha256": "19935e65ee57e22a8930e19aaab1b5afc3ab3ac6a423dd798546e47f68a19013"
+  },
+  {
+    "id": "TCD_Bridge",
+    "passed": true,
+    "errors": [],
+    "sha256": "303ae5f154e3ad5baafea323fbc52fc2142bc9b995db7026ab67fdd582567642"
+  },
+  {
+    "id": "TCD_Engine",
+    "passed": true,
+    "errors": [],
+    "sha256": "836bbcb40433bb00a3cda0368ecfae8d6c23449c9a6b49ea8a04589880aad144"
+  },
+  {
+    "id": "TCD_Hull",
+    "passed": true,
+    "errors": [],
+    "sha256": "9a677db739f157eeb53511198cab8e477205e63839d9d02dabdd6c83fcd46c1a"
+  },
+  {
+    "id": "TCD_TurretYaw",
+    "passed": true,
+    "errors": [],
+    "sha256": "fe2c5646f28cda91f58f06741a3bf920f44a9b95b4af87bef303f5349153f798"
+  }
+]

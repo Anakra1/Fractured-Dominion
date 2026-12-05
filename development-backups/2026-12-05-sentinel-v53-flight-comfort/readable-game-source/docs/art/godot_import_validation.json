@@ -1,0 +1,290 @@
+[
+  {
+    "id": "TCD_Sentinel",
+    "scale_m": 80,
+    "hardpoints": 2,
+    "turrets": 2,
+    "engines": 2,
+    "load_ms": 27.427
+  },
+  {
+    "id": "TCD_Excavator",
+    "scale_m": 150,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 237.157
+  },
+  {
+    "id": "AF_Spectre",
+    "scale_m": 80,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 238.844
+  },
+  {
+    "id": "AF_Horizon",
+    "scale_m": 125.00001,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 233.441
+  },
+  {
+    "id": "VI_Reaper",
+    "scale_m": 80,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 250.398
+  },
+  {
+    "id": "VI_Obliterator",
+    "scale_m": 1000,
+    "hardpoints": 10,
+    "turrets": 10,
+    "engines": 4,
+    "load_ms": 283.52
+  },
+  {
+    "id": "OSC_Harvester",
+    "scale_m": 180,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 288.716
+  },
+  {
+    "id": "OSC_Wayfarer",
+    "scale_m": 311.99997,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 244.951
+  },
+  {
+    "id": "TCD_Enforcer",
+    "scale_m": 160.00002,
+    "hardpoints": 3,
+    "turrets": 3,
+    "engines": 2,
+    "load_ms": 220.194
+  },
+  {
+    "id": "TCD_Longbow",
+    "scale_m": 350,
+    "hardpoints": 4,
+    "turrets": 4,
+    "engines": 2,
+    "load_ms": 228.073
+  },
+  {
+    "id": "TCD_Ironclad",
+    "scale_m": 650,
+    "hardpoints": 6,
+    "turrets": 6,
+    "engines": 2,
+    "load_ms": 235.437
+  },
+  {
+    "id": "TCD_Dreadguard",
+    "scale_m": 1000,
+    "hardpoints": 10,
+    "turrets": 10,
+    "engines": 4,
+    "load_ms": 261.103
+  },
+  {
+    "id": "TCD_Atlas",
+    "scale_m": 260,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 221.665
+  },
+  {
+    "id": "AF_Pulsar",
+    "scale_m": 160,
+    "hardpoints": 3,
+    "turrets": 3,
+    "engines": 2,
+    "load_ms": 264.41
+  },
+  {
+    "id": "TCD_Lifeline",
+    "scale_m": 190,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 250.513
+  },
+  {
+    "id": "AF_Aurora",
+    "scale_m": 350,
+    "hardpoints": 4,
+    "turrets": 4,
+    "engines": 2,
+    "load_ms": 281.361
+  },
+  {
+    "id": "TCD_Pathfinder",
+    "scale_m": 125,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 262.23
+  },
+  {
+    "id": "AF_Equinox",
+    "scale_m": 650,
+    "hardpoints": 6,
+    "turrets": 6,
+    "engines": 2,
+    "load_ms": 311.546
+  },
+  {
+    "id": "AF_Ascendant",
+    "scale_m": 1000.00006,
+    "hardpoints": 10,
+    "turrets": 10,
+    "engines": 2,
+    "load_ms": 329.439
+  },
+  {
+    "id": "AF_Prospector",
+    "scale_m": 150,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 262.911
+  },
+  {
+    "id": "AF_Meridian",
+    "scale_m": 260,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 256.05
+  },
+  {
+    "id": "VI_Ravager",
+    "scale_m": 160,
+    "hardpoints": 3,
+    "turrets": 3,
+    "engines": 2,
+    "load_ms": 326.822
+  },
+  {
+    "id": "AF_Aegis",
+    "scale_m": 190.00002,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 279.44
+  },
+  {
+    "id": "VI_Punisher",
+    "scale_m": 350,
+    "hardpoints": 4,
+    "turrets": 4,
+    "engines": 4,
+    "load_ms": 267.677
+  },
+  {
+    "id": "VI_Tyrant",
+    "scale_m": 650,
+    "hardpoints": 6,
+    "turrets": 6,
+    "engines": 4,
+    "load_ms": 310.241
+  },
+  {
+    "id": "VI_Drudge",
+    "scale_m": 150,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 505.158
+  },
+  {
+    "id": "OSC_Nomad",
+    "scale_m": 80,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 236.58
+  },
+  {
+    "id": "VI_Colossus",
+    "scale_m": 260,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 226.255
+  },
+  {
+    "id": "OSC_Outrider",
+    "scale_m": 160,
+    "hardpoints": 3,
+    "turrets": 3,
+    "engines": 2,
+    "load_ms": 316.224
+  },
+  {
+    "id": "VI_Custodian",
+    "scale_m": 190,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 232.679
+  },
+  {
+    "id": "OSC_Marauder",
+    "scale_m": 350,
+    "hardpoints": 4,
+    "turrets": 4,
+    "engines": 2,
+    "load_ms": 254.405
+  },
+  {
+    "id": "VI_Stalker",
+    "scale_m": 125,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 227.318
+  },
+  {
+    "id": "OSC_Pioneer",
+    "scale_m": 650,
+    "hardpoints": 6,
+    "turrets": 6,
+    "engines": 2,
+    "load_ms": 266.355
+  },
+  {
+    "id": "OSC_Behemoth",
+    "scale_m": 1000,
+    "hardpoints": 10,
+    "turrets": 10,
+    "engines": 2,
+    "load_ms": 276.328
+  },
+  {
+    "id": "OSC_Mechanic",
+    "scale_m": 190,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 240.57
+  },
+  {
+    "id": "OSC_Trailblazer",
+    "scale_m": 125,
+    "hardpoints": 2,
+    "turrets": 1,
+    "engines": 2,
+    "load_ms": 248.768
+  }
+]

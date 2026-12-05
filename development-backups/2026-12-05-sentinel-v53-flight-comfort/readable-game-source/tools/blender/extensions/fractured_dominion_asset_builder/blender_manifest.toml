@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "fractured_dominion_asset_builder"
+version = "0.2.0"
+name = "Fractured Dominion Asset Studio Preview"
+tagline = "Reference-led modular hard-surface assets and Godot PBR exports"
+maintainer = "Fractured Dominion"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Modeling", "Material", "Import-Export"]
+
+[permissions]
+files = "Read local references and CC0 maps; save editable assets and game exports"

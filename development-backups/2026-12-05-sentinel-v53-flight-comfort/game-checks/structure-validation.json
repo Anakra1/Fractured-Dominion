@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "meshes_all_lods": 87,
+  "embedded_images": 10,
+  "materials": 26,
+  "source_glb_preserved": true,
+  "source_blend_copy_verified": true,
+  "four_lods": {
+    "LOD0": 364484,
+    "LOD1": 174935,
+    "LOD2": 65598,
+    "LOD3": 20041
+  },
+  "turrets_per_lod": 10,
+  "engines_per_lod": 2
+}

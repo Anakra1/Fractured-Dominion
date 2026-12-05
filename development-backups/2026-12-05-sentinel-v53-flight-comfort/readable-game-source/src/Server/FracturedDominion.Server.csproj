@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk.Web"><ItemGroup><ProjectReference Include="../Core/FracturedDominion.Core.csproj"/><ProjectReference Include="../Persistence/FracturedDominion.Persistence.csproj"/></ItemGroup></Project>

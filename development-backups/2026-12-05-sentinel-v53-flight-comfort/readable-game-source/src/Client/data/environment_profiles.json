@@ -1,0 +1,11 @@
+{
+  "default":"colonial",
+  "profiles":[
+    {"id":"colonial","name":"TCD / Colonial blue","texture":"colonial_blue_nebula.png","exposure":0.85,"fill":"a8bfd3"},
+    {"id":"aurelian","name":"AF / Violet and teal","texture":"aurelian_violet_teal_nebula.png","exposure":0.8,"fill":"a6c8d2"},
+    {"id":"varkon","name":"VI / Crimson frontier","texture":"varkon_crimson_nebula.png","exposure":0.7,"fill":"c2a6a0"},
+    {"id":"coalition","name":"OSC / Amber frontier","texture":"coalition_amber_nebula.png","exposure":0.75,"fill":"c9bba4"},
+    {"id":"wormhole","name":"Uncharted / Green and violet","texture":"wormhole_green_violet.png","exposure":0.65,"fill":"a6c3b4"},
+    {"id":"deep","name":"Deep space","texture":"deep_space_starfield.png","exposure":1.0,"fill":"aab9ce"}
+  ]
+}
