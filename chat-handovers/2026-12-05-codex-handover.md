@@ -103,3 +103,23 @@ the owner explicitly stopped it. Do not resume it or clean it up automatically.
 
 Current requested task: save this lightweight handover and use this approach
 for future continuity. No further game feature has been requested in this turn.
+
+## Later session update — new fighter and pirate integration
+
+The website now displays the Sentinel v54 export; the live viewer and rotation
+were verified after deployment. This did not replace the in-game v53 Sentinel.
+
+The owner cancelled the reference-led frig1 reconstruction and instead requested
+an original smaller fighter with smooth curves, elegant geometry and no boxlike
+hull. Kestrel F-01 was built and rendered in Blender, approved enthusiastically,
+and then requested as the pirate ship. Its source is at
+G:/Codex/FracturedDominion-Assets/Fighter01/fighter01.blend (generator and renders
+beside it). The design is approximately 17.6 m long, with a swept wing silhouette,
+flowing fuselage, low canopy, canted fins, twin integrated engines and nose guns;
+satin titanium, petrol navy and muted copper are the chosen colours.
+
+Kestrel is now integrated as the pirate visual, retaining existing AI and combat
+stats. Three LODs, real muzzle/engine sockets, fitted shield and explosion effects
+are verified. All 144 tests, full client smoke and a GPU fight passed. See the
+live game project's docs/art/KESTREL_PIRATE_F01.md for details. This was a local
+asset integration; no model/project backups were uploaded to GitHub.
