@@ -1,0 +1,300 @@
+{
+  "stage": "2026-12-05-sentinel-v53-flight-comfort",
+  "game_commit": "7bd449b6da958ce4af7b2eb668f33cd7c42cbf4e",
+  "game_tag": "stage/2026-12-05-sentinel-v53-flight-comfort",
+  "archives": [
+    {
+      "name": "game-history.bundle",
+      "bytes": 1950943320,
+      "sha256": "37a1ba0f4b163a44faaccf01973bde066011895ac0970c1f31c64fc59914f3ec",
+      "parts": [
+        {
+          "file": "archives/game-history.bundle.part001",
+          "bytes": 41943040,
+          "sha256": "49d52c163c6db4f1ed4045a72be3e3c2ef6913dd622c6d94ba7d45d84f5f1b19"
+        },
+        {
+          "file": "archives/game-history.bundle.part002",
+          "bytes": 41943040,
+          "sha256": "85929092f45d97678df93abc572ddf10ff1d1f9eae1c7d76865a028d2a29c0e4"
+        },
+        {
+          "file": "archives/game-history.bundle.part003",
+          "bytes": 41943040,
+          "sha256": "21e231ce3d97ffb4cabd3eddb746ccd5426a956bdb87e7d9034c75565a78c644"
+        },
+        {
+          "file": "archives/game-history.bundle.part004",
+          "bytes": 41943040,
+          "sha256": "a6be0b0293c477cc8fb2bb7b90c1843c99af49f19ceaf634c379ff41b10f6147"
+        },
+        {
+          "file": "archives/game-history.bundle.part005",
+          "bytes": 41943040,
+          "sha256": "3b39154630850742a60454a92a1ef6afd1dce6f4f7577ef5ffe561884ea398cb"
+        },
+        {
+          "file": "archives/game-history.bundle.part006",
+          "bytes": 41943040,
+          "sha256": "f3f0f5cf284f65af1384abaf0dad436ee372b93ad8fd1887e0925c006f05871c"
+        },
+        {
+          "file": "archives/game-history.bundle.part007",
+          "bytes": 41943040,
+          "sha256": "eafcf02fcd36000c61eb5aff4e86416e77da60af8b4c3bf3ff324c7a9fb5c495"
+        },
+        {
+          "file": "archives/game-history.bundle.part008",
+          "bytes": 41943040,
+          "sha256": "b1fd2be78d378fb2064e74807206ff50554f7c44ef84a6cdc3c9ba2b170b12b4"
+        },
+        {
+          "file": "archives/game-history.bundle.part009",
+          "bytes": 41943040,
+          "sha256": "d85fef7937cd409943462475d8327d8513721983ef218f6e427201ed5bafd6fa"
+        },
+        {
+          "file": "archives/game-history.bundle.part010",
+          "bytes": 41943040,
+          "sha256": "5034df788d4d3813211eae1568a4845cf66f1817269b1c307025a4798c961fcc"
+        },
+        {
+          "file": "archives/game-history.bundle.part011",
+          "bytes": 41943040,
+          "sha256": "4a8bde9e0d1c4689cbfb29fda7092847d60d9c9afdfffd7106d33472451f154f"
+        },
+        {
+          "file": "archives/game-history.bundle.part012",
+          "bytes": 41943040,
+          "sha256": "af0976eff200ae22aee8c7e7d6e915ba75bd7a59f8db0cd151d0a2d9a3d0f6f2"
+        },
+        {
+          "file": "archives/game-history.bundle.part013",
+          "bytes": 41943040,
+          "sha256": "ffee31e0d92b69663b7cc92cfd75830ddaeb71ff8680870619efe3564abd7a48"
+        },
+        {
+          "file": "archives/game-history.bundle.part014",
+          "bytes": 41943040,
+          "sha256": "930a02e8813d47fc03506edddb04544e2d32275f7f92aecb17b09e350e7fb9e6"
+        },
+        {
+          "file": "archives/game-history.bundle.part015",
+          "bytes": 41943040,
+          "sha256": "8a9d1d78fefe0dedb32edc68b814d1599f26a2e1834a433da481e17cf93d0ee8"
+        },
+        {
+          "file": "archives/game-history.bundle.part016",
+          "bytes": 41943040,
+          "sha256": "e3a1c827933091f6a687b01db49aeb6638fdc376ee804b745b6b6acf0d1d5bc0"
+        },
+        {
+          "file": "archives/game-history.bundle.part017",
+          "bytes": 41943040,
+          "sha256": "d538f433ff5526198641f9101c52d87e322a943a5fd6943cd8db62eec950f608"
+        },
+        {
+          "file": "archives/game-history.bundle.part018",
+          "bytes": 41943040,
+          "sha256": "81c43603c4a37057c2af8d62b6422898068d1c61052ed70b74508dc2c1e07e53"
+        },
+        {
+          "file": "archives/game-history.bundle.part019",
+          "bytes": 41943040,
+          "sha256": "6d69162c053591758e3886aec2ad77b4c7919059a7031cde6827947213810305"
+        },
+        {
+          "file": "archives/game-history.bundle.part020",
+          "bytes": 41943040,
+          "sha256": "09651d4dde97cb3c413a424570e4284eea50b2188c953261f1b2e8fa042cc36c"
+        },
+        {
+          "file": "archives/game-history.bundle.part021",
+          "bytes": 41943040,
+          "sha256": "0f0ac19596b3c8bcaccd64052edf93742bab3f7047b90ad9e5c392e4eb44f2cc"
+        },
+        {
+          "file": "archives/game-history.bundle.part022",
+          "bytes": 41943040,
+          "sha256": "0f6d8f01c4993a9acf358f0efc59f1d84362b40e93dd5726e3d0191b64bd726d"
+        },
+        {
+          "file": "archives/game-history.bundle.part023",
+          "bytes": 41943040,
+          "sha256": "754f8f8c135f8eb5b5d1b95d9d988ade72687eeacc67947333741f9053993632"
+        },
+        {
+          "file": "archives/game-history.bundle.part024",
+          "bytes": 41943040,
+          "sha256": "bc7cf96d02adff798a75de1ff59d458e3bfba566f59413ed0dda1f3029638dc5"
+        },
+        {
+          "file": "archives/game-history.bundle.part025",
+          "bytes": 41943040,
+          "sha256": "471e2ec933417503f581d172ed55cc938d262734a5ca158cea943126b6376199"
+        },
+        {
+          "file": "archives/game-history.bundle.part026",
+          "bytes": 41943040,
+          "sha256": "b83d6369582b979f045e995f8d55fbcbcad997e54bc57772bf2d2a0fc3159cc6"
+        },
+        {
+          "file": "archives/game-history.bundle.part027",
+          "bytes": 41943040,
+          "sha256": "0050238790f8f832f9ac1611896418d7a8d305774ab9d38b6bc2893b4777662b"
+        },
+        {
+          "file": "archives/game-history.bundle.part028",
+          "bytes": 41943040,
+          "sha256": "7691418b0460fbd63fe760a1bb25d8d91f40e7d15c47a0695ecab5b4008c494d"
+        },
+        {
+          "file": "archives/game-history.bundle.part029",
+          "bytes": 41943040,
+          "sha256": "afe743773a4be97016a16799cd3fd1d4f3b53b1ddefcf9868ebe13b33138f489"
+        },
+        {
+          "file": "archives/game-history.bundle.part030",
+          "bytes": 41943040,
+          "sha256": "28405d90b76be50ef65a9c4dfa7ee0cf592ccc5d39553ba433c7d615f7e677a6"
+        },
+        {
+          "file": "archives/game-history.bundle.part031",
+          "bytes": 41943040,
+          "sha256": "0734327d5624d20b299a51e165fdbb6c1a66896bd0d06d4e7d5cd2615cc35912"
+        },
+        {
+          "file": "archives/game-history.bundle.part032",
+          "bytes": 41943040,
+          "sha256": "7b9015f5cb84c6ec40094d1b8e6388de048b4e1e71c6ff78d9d1b8395bf42324"
+        },
+        {
+          "file": "archives/game-history.bundle.part033",
+          "bytes": 41943040,
+          "sha256": "2b4a0518e5d1cecea1b881636e2adf7acf5fab508f9a54ac906f1199bfe87945"
+        },
+        {
+          "file": "archives/game-history.bundle.part034",
+          "bytes": 41943040,
+          "sha256": "e1cb1de0f2502041797a571d266bc72663ed637711e7e3842721b1c9a14875a1"
+        },
+        {
+          "file": "archives/game-history.bundle.part035",
+          "bytes": 41943040,
+          "sha256": "41de3c530833aff1439c5eba8e555e8ea0b8308fd7851cd3b9892a000bf7b2b2"
+        },
+        {
+          "file": "archives/game-history.bundle.part036",
+          "bytes": 41943040,
+          "sha256": "6b2a1bac5e6acf5a1e08e9240b3b5423822e84ea6552ffd344eda1c47814af96"
+        },
+        {
+          "file": "archives/game-history.bundle.part037",
+          "bytes": 41943040,
+          "sha256": "bfefa91d7aff3c3cfbdb8551647e5515dbc1a5086a9ec06c0c476f377df75bb6"
+        },
+        {
+          "file": "archives/game-history.bundle.part038",
+          "bytes": 41943040,
+          "sha256": "6e9e1bee6ca26d2cc5e1e2939d74ed423583d85c22f4e5efbb441da44a9da12c"
+        },
+        {
+          "file": "archives/game-history.bundle.part039",
+          "bytes": 41943040,
+          "sha256": "0d24c52c1c53c74204b1a60680b445932f0d32c68f4fee1a9b9c2b82b341e744"
+        },
+        {
+          "file": "archives/game-history.bundle.part040",
+          "bytes": 41943040,
+          "sha256": "f3b92eb56b82a72f6cee68259a39ebecb72e96c8d2799123396c9a613e074863"
+        },
+        {
+          "file": "archives/game-history.bundle.part041",
+          "bytes": 41943040,
+          "sha256": "85f2969577fc83caea25d86060b754d2c7537e16c110f2307eda90584eeda3df"
+        },
+        {
+          "file": "archives/game-history.bundle.part042",
+          "bytes": 41943040,
+          "sha256": "ad2ee2dffc1dae3ff68a2bfbeee9a710fb379fd1f567ec985e7670d9c0820eb4"
+        },
+        {
+          "file": "archives/game-history.bundle.part043",
+          "bytes": 41943040,
+          "sha256": "6cbe0c2a351d1e568faf0260d389a0b63ec290232e70d84fb05ef97627c08e34"
+        },
+        {
+          "file": "archives/game-history.bundle.part044",
+          "bytes": 41943040,
+          "sha256": "bcd428092536b75ff8a4c7d6a08a8ca45f42aeca8d79ec8cc971fb46852ed0dd"
+        },
+        {
+          "file": "archives/game-history.bundle.part045",
+          "bytes": 41943040,
+          "sha256": "82c3667bafe2fed2a1a263df6eaf1acfa5b0d051aea958a7ab11e3971965c595"
+        },
+        {
+          "file": "archives/game-history.bundle.part046",
+          "bytes": 41943040,
+          "sha256": "4d5b05bafe3472bc8b57ea7fb27f6eac29d1f54bd2d0235ed298850de2397d05"
+        },
+        {
+          "file": "archives/game-history.bundle.part047",
+          "bytes": 21563480,
+          "sha256": "9adf4953904bb6747fe1e41facb6178646a633315f6d7196ac529cc557aaf30f"
+        }
+      ]
+    },
+    {
+      "name": "asset-studio-concepts.zip",
+      "bytes": 304066596,
+      "sha256": "6a38af3ca3c1f74aa3186a77c6566ac787019446f8e6581e7ec2a00635d02681",
+      "parts": [
+        {
+          "file": "archives/asset-studio-concepts.zip.part001",
+          "bytes": 41943040,
+          "sha256": "b5d2be8d0d312a2cf36e34cc2d7a088313be257205c2120afdc2af7376bd0d12"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part002",
+          "bytes": 41943040,
+          "sha256": "0af7d3185b468c21acd4292d93aec940c36cd5103bd2eb6dd6440d9fa623ca9c"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part003",
+          "bytes": 41943040,
+          "sha256": "86bf56e4ac2aae2e93f937f1412368f5f2a6eb6f558bb1075769a058bc114c7b"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part004",
+          "bytes": 41943040,
+          "sha256": "9ef09f35881dc2e7d5e3e91746adeb16fee135500d80663eb6058a5db1808cb7"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part005",
+          "bytes": 41943040,
+          "sha256": "ac91274c5f2c16c4d0f929cda1cb7451af7d2fb6382523e2487a959444580461"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part006",
+          "bytes": 41943040,
+          "sha256": "bd2f304d66c7ff3cc44be679d2f132090290614333ee6b6852fedb5a3c74382d"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part007",
+          "bytes": 41943040,
+          "sha256": "5bcbf91364fc82a8ae325a465cb9bc0f9d525c20f7a98da455e35743ede3c4fe"
+        },
+        {
+          "file": "archives/asset-studio-concepts.zip.part008",
+          "bytes": 10465316,
+          "sha256": "72b859e2558386075caf36fea816e8d1192345dd4b24f0b2b35b46a6bd30d1dd"
+        }
+      ]
+    }
+  ],
+  "command_centre_source": {
+    "file": "command-centre-source.zip",
+    "sha256": "c5f1fca28364b82eb24cd2b0bc3cc9a4c8dd056931347a851d4c5bfdab945dbb"
+  }
+}
