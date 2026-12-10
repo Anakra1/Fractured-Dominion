@@ -1,1 +1,90 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Development progress | Fractured Dominion</title><link rel="stylesheet" href="styles.css"><script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script></head><body><header class="site-header"><div class="container nav-wrap"><div class="brand"><span class="brand-top">DEVELOPMENT LOG</span><h1>Fractured Dominion</h1></div><nav><a href="index.html">Home</a><a href="#sentinel">Sentinel</a><a href="#aster">Aster Anchorage</a></nav></div></header><main><section class="section"><div class="container"><p class="section-label">Asset development / December 2026</p><h2>From concept to reality</h2><p>Original concept artwork alongside our existing exported Blender models. Rotate and zoom the 3D previews. These exports represent development snapshots, not the latest live Blender edits.</p></div></section><section class="section section-dark" id="sentinel"><div class="container"><p class="section-label">Development asset</p><h3>Sentinel-class frigate</h3><div class="grid grid-2"><article class="feature-card progress-card"><h4>Original concept artwork</h4><img class="asset-image" src="assets/sentinel-warship.webp" alt="Sentinel-class frigate concept artwork"></article><article class="feature-card progress-card"><h4>Interactive 3D model</h4><model-viewer src="assets/sentinel-v54.glb" poster="assets/sentinel-warship.webp" alt="Sentinel SC741 v54 frigate 3D development model" camera-controls auto-rotate loading="lazy" shadow-intensity="0.6" camera-orbit="45deg 75deg auto" touch-action="pan-y"></model-viewer><p class="model-note">Drag to rotate · Scroll to zoom. <a href="assets/sentinel-v54.glb">Download GLB</a></p></article></div><p>Sentinel SC741 v54 export, updated 5 December 2026. This interactive preview shows the new frigate design and its exported materials. The model remains a development asset.</p></div></section><section class="section section-dark" id="aster"><div class="container"><p class="section-label">Development asset</p><h3>Aster Anchorage</h3><div class="grid grid-2"><article class="feature-card progress-card"><h4>Original concept artwork</h4><img class="asset-image" src="assets/aster-command-station.webp" alt="Aster Anchorage concept artwork"></article><article class="feature-card progress-card"><h4>Interactive 3D model</h4><model-viewer src="assets/aster.glb" poster="assets/aster-command-station.webp" alt="Aster Anchorage 3D development model" camera-controls auto-rotate loading="lazy" shadow-intensity="0.6" camera-orbit="45deg 75deg auto" touch-action="pan-y"></model-viewer><p class="model-note">Drag to rotate · Scroll to zoom. <a href="assets/aster.glb">Download GLB</a></p></article></div><p>Existing station development export. Docking structures, industrial armour and orbital defence are being developed; proportions and final detail remain under review.</p></div></section><section class="section"><div class="container"><h3>Planned game systems</h3><p>Space combat, mining, manufacturing, logistics, exploration, player markets and planetary warfare are planned or in development.</p><a class="button button-primary" href="index.html">Return to homepage</a></div></section></main><footer class="site-footer"><div class="container">Fractured Dominion · Work in progress</div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore the current Sentinel frigate and Enforcer destroyer in 3D, with artwork rendered from the actual ship models.">
+  <title>Ships &amp; development | Fractured Dominion</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <script defer src="assets/ship-viewers-2026-12-10.js"></script>
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <div class="brand"><span class="brand-top">DEVELOPMENT LOG</span><h1>Fractured Dominion</h1></div>
+  <nav aria-label="Development navigation"><a href="index.html">Home</a><a href="#sentinel">Sentinel</a><a href="#enforcer">Enforcer</a><a href="#aster">Aster Anchorage</a></nav>
+</div></header>
+<main>
+  <section class="section"><div class="container">
+    <p class="section-label">Ship showcase / December 2026</p>
+    <h2>From model to artwork</h2>
+    <p>Explore the current Sentinel and Enforcer designs. Each artwork was rendered in Blender from the same ship model shown in its interactive preview.</p>
+    <p class="model-note">Drag to rotate and scroll or pinch to zoom. These are web previews with reduced texture sizes; the editable source models remain separate. Ships and gameplay are still in development.</p>
+  </div></section>
+
+    <section class="section section-dark" id="sentinel">
+      <div class="container">
+        <p class="section-label">Current ship model / 10 December 2026</p>
+        <h3>Sentinel frigate</h3>
+        <div class="grid grid-2">
+          <article class="feature-card progress-card">
+            <h4>Orbital artwork</h4>
+            <a href="assets/sentinel-artwork-2026-12-10.jpg" target="_blank" rel="noopener">
+              <img class="asset-image ship-art" src="assets/sentinel-artwork-2026-12-10.jpg" alt="Sentinel above a planet, rendered from its current Blender model" width="2560" height="1440" loading="lazy">
+            </a>
+            <p class="model-note">Rendered from this ship's actual geometry and materials. Open the image to view it full size.</p>
+          </article>
+          <article class="feature-card progress-card">
+            <h4>Interactive 3D model</h4>
+            <model-viewer id="sentinel-model" src="assets/sentinel-2026-12-10.glb"
+              poster="assets/sentinel-artwork-2026-12-10.jpg" alt="Current Sentinel frigate interactive 3D model"
+              camera-controls auto-rotate loading="lazy" shadow-intensity="0.4"
+              camera-orbit="45deg 65deg auto" exposure="1" touch-action="pan-y">
+            </model-viewer>
+            <p class="model-note" data-model-status="sentinel-model" role="status">Loading the 3D preview when visible.</p>
+            <p class="model-note"><a href="assets/sentinel-2026-12-10.glb" download>Download Sentinel GLB (13.7 MB)</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-dark" id="enforcer">
+      <div class="container">
+        <p class="section-label">Current ship model / 10 December 2026</p>
+        <h3>Enforcer destroyer</h3>
+        <div class="grid grid-2">
+          <article class="feature-card progress-card">
+            <h4>Orbital artwork</h4>
+            <a href="assets/enforcer-artwork-2026-12-10.jpg" target="_blank" rel="noopener">
+              <img class="asset-image ship-art" src="assets/enforcer-artwork-2026-12-10.jpg" alt="Enforcer above a planet, rendered from its current Blender model" width="2560" height="1440" loading="lazy">
+            </a>
+            <p class="model-note">Rendered from this ship's actual geometry and materials. Open the image to view it full size.</p>
+          </article>
+          <article class="feature-card progress-card">
+            <h4>Interactive 3D model</h4>
+            <model-viewer id="enforcer-model" src="assets/enforcer-2026-12-10.glb"
+              poster="assets/enforcer-artwork-2026-12-10.jpg" alt="Current Enforcer destroyer interactive 3D model"
+              camera-controls auto-rotate loading="lazy" shadow-intensity="0.4"
+              camera-orbit="45deg 65deg auto" exposure="1" touch-action="pan-y">
+            </model-viewer>
+            <p class="model-note" data-model-status="enforcer-model" role="status">Loading the 3D preview when visible.</p>
+            <p class="model-note"><a href="assets/enforcer-2026-12-10.glb" download>Download Enforcer GLB (9.0 MB)</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  <section class="section section-dark" id="aster"><div class="container">
+    <p class="section-label">Station development asset</p><h3>Aster Anchorage</h3>
+    <div class="grid grid-2">
+      <article class="feature-card progress-card"><h4>Original concept artwork</h4><img class="asset-image" src="assets/aster-command-station.webp" alt="Aster Anchorage concept artwork" loading="lazy"></article>
+      <article class="feature-card progress-card"><h4>Interactive 3D model</h4>
+        <model-viewer src="assets/aster.glb" poster="assets/aster-command-station.webp" alt="Aster Anchorage 3D development model" camera-controls auto-rotate loading="lazy" shadow-intensity="0.6" camera-orbit="45deg 75deg auto" touch-action="pan-y"></model-viewer>
+        <p class="model-note">Drag to rotate · Scroll to zoom. <a href="assets/aster.glb">Download GLB</a></p>
+      </article>
+    </div>
+    <p>Existing station development export. Docking structures, industrial armour and orbital defence are being developed; proportions and final detail remain under review.</p>
+  </div></section>
+  <section class="section"><div class="container"><h3>Planned game systems</h3><p>Space combat, mining, manufacturing, logistics, exploration, player markets and planetary warfare are planned or in development.</p><a class="button button-primary" href="index.html">Return to homepage</a></div></section>
+</main>
+<footer class="site-footer"><div class="container">Fractured Dominion · Work in progress</div></footer>
+</body>
+</html>
